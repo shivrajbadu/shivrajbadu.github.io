@@ -4,7 +4,7 @@
   <id>http://shivrajbadu.com.np/</id>
   <title>Let's code</title>
   <subtitle>This blog provides you the articles about various topics on various programming language.</subtitle>
-  <updated>2026-09-13T00:06:01+05:45</updated>
+  <updated>2026-11-28T13:33:30+05:45</updated>
   <author>
     <name>Shivraj Badu</name>
     <uri>http://shivrajbadu.com.np/</uri>
@@ -17,6 +17,46 @@
   <icon>/assets/img/favicons/favicon.ico</icon>
   <logo>/assets/img/favicons/favicon-96x96.png</logo>
 
+
+  
+  <entry>
+    <title>When Patching Is Too Slow: The Rise of Emergency Web Shutdowns</title>
+    <link href="http://shivrajbadu.com.np/posts/when-patching-is-too-slow-the-rise-of-emergency-web-shutdowns/" rel="alternate" type="text/html" title="When Patching Is Too Slow: The Rise of Emergency Web Shutdowns" />
+    <published>2026-11-28T13:31:06+05:45</published>
+  
+    <updated>2026-11-28T13:31:06+05:45</updated>
+  
+    <id>http://shivrajbadu.com.np/posts/when-patching-is-too-slow-the-rise-of-emergency-web-shutdowns/</id>
+    <content src="http://shivrajbadu.com.np/posts/when-patching-is-too-slow-the-rise-of-emergency-web-shutdowns/" />
+    <author>
+      <name>Shivraj Badu</name>
+    </author>
+
+  
+    
+    <category term="Security" />
+    
+    <category term="DevOps" />
+    
+  
+
+  
+    <summary>
+      
+
+
+
+
+
+      When Patching Is Too Slow: The Rise of Emergency Web Shutdowns
+
+Introduction
+
+Across the globe, the web’s underlying runtimes have been hit by a wave of high‑severity zero‑days that left public portals exposed within hours of disclosure. When an unauthenticated attacker can execute arbitrary code on a server, the safest immediate response for many organisations has been to shut down the affecte...
+    </summary>
+  
+
+  </entry>
 
   
   <entry>
@@ -177,46 +217,6 @@ Introduction
 For decades, relational databases and their normalized table structures dominated data modeling. Rows, columns, foreign keys, and JOIN operations formed the mental model for how we organize information. This worked brilliantly for transactional systems, business applications, and structured data.
 
 The...
-    </summary>
-  
-
-  </entry>
-
-  
-  <entry>
-    <title>Mastering System Design: 50 Real-World Scenarios from Rate Limiters to Distributed Systems</title>
-    <link href="http://shivrajbadu.com.np/posts/mastering-system-design-50-real-world-scenarios-distributed-systems/" rel="alternate" type="text/html" title="Mastering System Design: 50 Real-World Scenarios from Rate Limiters to Distributed Systems" />
-    <published>2026-08-29T09:20:00+05:45</published>
-  
-    <updated>2026-08-29T09:20:00+05:45</updated>
-  
-    <id>http://shivrajbadu.com.np/posts/mastering-system-design-50-real-world-scenarios-distributed-systems/</id>
-    <content src="http://shivrajbadu.com.np/posts/mastering-system-design-50-real-world-scenarios-distributed-systems/" />
-    <author>
-      <name>Shivraj Badu</name>
-    </author>
-
-  
-    
-    <category term="Backend" />
-    
-    <category term="System-Design" />
-    
-  
-
-  
-    <summary>
-      
-
-
-
-
-
-      Mastering System Design: 50 Real-World Scenarios from Rate Limiters to Distributed Systems
-
-Introduction
-
-System design interviews and real-world architecture decisions share a common challenge: translating business requirements into scalable, reliable technical systems. Whether you’re designing a URL shortener for millions of users or architecting a real-time notification system, the patterns ...
     </summary>
   
 
