@@ -1,38 +1,63 @@
 #!/usr/bin/env bash
-set -e # Abort script if any command fails
+set -e
 
 run_deploy() {
-  # 1. Ensure we are on main and push posts
+  # 1. Ensure we are on main
   git checkout main
-  git push origin main
 
-  # 2. Build the site
+  # 2. Check if there are changes to commit in main
+  if git status --porcelain | grep -q .; then
+    # Get commit message from script argument or ask interactively
+    COMMIT_MSG="$1"
+    if [ -z "$COMMIT_MSG" ]; then
+      read -r -p "Enter commit message for main: " COMMIT_MSG
+    fi
+
+    if [ -z "$COMMIT_MSG" ]; then
+      echo " Error: Commit message cannot be empty."
+      exit 1
+    fi
+
+    # Stage and commit md files/changes on main
+    echo "==> Staging and committing to main..."
+    git add .
+    git commit -m "$COMMIT_MSG"
+    echo "==> Pushing to origin main..."
+    git push origin main
+  else
+    echo "==> No new changes to commit on main."
+    COMMIT_MSG="Site rebuild"
+  fi
+
+  # 3. Build the Jekyll site
   echo "==> Building Jekyll site..."
   bundle exec jekyll build
 
-  # 3. Switch to gh-pages branch
+  # 4. Switch to gh-pages and pull latest updates
   echo "==> Switching to gh-pages..."
   git checkout gh-pages
+  git pull origin gh-pages --rebase
 
-  # 4. Sync _site/ content to root
-  echo "==> Syncing content..."
+  # 5. Sync _site/ content to root and clean up
+  echo "==> Syncing build content to gh-pages..."
   rsync -a _site/ .
-
-  # 5. Clean up _site/
   rm -rf _site/
 
-  # 6. Commit and push gh-pages
+  # 6. Commit and push to gh-pages with a relevant message
   echo "==> Committing and pushing to gh-pages..."
   git add .
-  git commit -m "Update site content"
-  git push origin gh-pages
+  if git diff-index --quiet HEAD --; then
+    echo "No content changes detected on gh-pages."
+  else
+    git commit -m "Deploy: $COMMIT_MSG"
+    git push origin gh-pages
+  fi
 
   # 7. Return to main
   echo "==> Returning to main..."
   git checkout main
 
-  echo " Done! Successfully deployed to gh-pages and switched back to main."
+  echo " Successfully committed to main and deployed to gh-pages!"
 }
 
-# Run the function (entirely loaded in memory)
-run_deploy
+run_deploy "$@"
