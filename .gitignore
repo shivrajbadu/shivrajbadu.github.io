@@ -23,3 +23,5 @@ assets/js/dist
 
 TEMPLATE_POST.html
 TEMPLATE_POST.md
+
+deploy.sh
