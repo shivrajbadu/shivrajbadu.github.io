@@ -4,7 +4,7 @@
   <id>http://shivrajbadu.com.np/</id>
   <title>Let's code</title>
   <subtitle>This blog provides you the articles about various topics on various programming language.</subtitle>
-  <updated>2026-11-28T13:44:32+05:45</updated>
+  <updated>2026-12-02T23:41:40+05:45</updated>
   <author>
     <name>Shivraj Badu</name>
     <uri>http://shivrajbadu.com.np/</uri>
@@ -17,6 +17,48 @@
   <icon>/assets/img/favicons/favicon.ico</icon>
   <logo>/assets/img/favicons/favicon-96x96.png</logo>
 
+
+  
+  <entry>
+    <title>Why Did Laravel Turn to Rust After Years on PHP?</title>
+    <link href="http://shivrajbadu.com.np/posts/why-did-laravel-turn-to-rust-after-years-on-php/" rel="alternate" type="text/html" title="Why Did Laravel Turn to Rust After Years on PHP?" />
+    <published>2026-12-02T23:29:23+05:45</published>
+  
+    <updated>2026-12-02T23:29:23+05:45</updated>
+  
+    <id>http://shivrajbadu.com.np/posts/why-did-laravel-turn-to-rust-after-years-on-php/</id>
+    <content src="http://shivrajbadu.com.np/posts/why-did-laravel-turn-to-rust-after-years-on-php/" />
+    <author>
+      <name>Shivraj Badu</name>
+    </author>
+
+  
+    
+    <category term="Backend" />
+    
+    <category term="Performance" />
+    
+    <category term="AI" />
+    
+  
+
+  
+    <summary>
+      
+
+
+
+
+
+      Why Did Laravel Turn to Rust After Years on PHP?
+
+Introduction
+
+For more than a decade, PHP and Laravel proved that developer happiness could outperform raw runtime speed in the market. Teams shipped startups, SaaS platforms, and enterprise portals in days because Laravel handled routing, authentication, queues, and database queries with minimal ceremony. So when Taylor Otwell and the Laravel t...
+    </summary>
+  
+
+  </entry>
 
   
   <entry>
@@ -173,48 +215,6 @@ On September 9, 2026, a 27-year-old AI researcher named Jacob Coxon did somethin
 Introduction
 
 Building AI applications in 2026 requires more than calling an LLM API. Production AI systems demand infrastructure that handles non-deterministic outputs, manages costs at scale, ensures quality without traditional testing, and maintains reliability despite model dependencies beyond your control.
-
-The...
-    </summary>
-  
-
-  </entry>
-
-  
-  <entry>
-    <title>Beyond Relational: Data Modeling with Vectors, Graphs, and Hybrid Architectures</title>
-    <link href="http://shivrajbadu.com.np/posts/beyond-relational-data-modeling-vectors-graphs-hybrid-architectures/" rel="alternate" type="text/html" title="Beyond Relational: Data Modeling with Vectors, Graphs, and Hybrid Architectures" />
-    <published>2026-08-29T22:00:00+05:45</published>
-  
-    <updated>2026-08-29T22:00:00+05:45</updated>
-  
-    <id>http://shivrajbadu.com.np/posts/beyond-relational-data-modeling-vectors-graphs-hybrid-architectures/</id>
-    <content src="http://shivrajbadu.com.np/posts/beyond-relational-data-modeling-vectors-graphs-hybrid-architectures/" />
-    <author>
-      <name>Shivraj Badu</name>
-    </author>
-
-  
-    
-    <category term="Database" />
-    
-    <category term="AI" />
-    
-  
-
-  
-    <summary>
-      
-
-
-
-
-
-      Beyond Relational: Data Modeling with Vectors, Graphs, and Hybrid Architectures
-
-Introduction
-
-For decades, relational databases and their normalized table structures dominated data modeling. Rows, columns, foreign keys, and JOIN operations formed the mental model for how we organize information. This worked brilliantly for transactional systems, business applications, and structured data.
 
 The...
     </summary>
