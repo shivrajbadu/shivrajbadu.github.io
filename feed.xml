@@ -4,7 +4,7 @@
   <id>http://shivrajbadu.com.np/</id>
   <title>Let's code</title>
   <subtitle>This blog provides you the articles about various topics on various programming language.</subtitle>
-  <updated>2026-12-02T23:41:40+05:45</updated>
+  <updated>2026-12-03T00:08:13+05:45</updated>
   <author>
     <name>Shivraj Badu</name>
     <uri>http://shivrajbadu.com.np/</uri>
@@ -17,6 +17,48 @@
   <icon>/assets/img/favicons/favicon.ico</icon>
   <logo>/assets/img/favicons/favicon-96x96.png</logo>
 
+
+  
+  <entry>
+    <title>Traditional CI/CD vs. AI Software Factory: What Changes?</title>
+    <link href="http://shivrajbadu.com.np/posts/traditional-cicd-vs-ai-software-factory-what-changes/" rel="alternate" type="text/html" title="Traditional CI/CD vs. AI Software Factory: What Changes?" />
+    <published>2026-12-03T00:00:35+05:45</published>
+  
+    <updated>2026-12-03T00:00:35+05:45</updated>
+  
+    <id>http://shivrajbadu.com.np/posts/traditional-cicd-vs-ai-software-factory-what-changes/</id>
+    <content src="http://shivrajbadu.com.np/posts/traditional-cicd-vs-ai-software-factory-what-changes/" />
+    <author>
+      <name>Shivraj Badu</name>
+    </author>
+
+  
+    
+    <category term="DevOps" />
+    
+    <category term="AI" />
+    
+  
+
+  
+    <summary>
+      
+
+
+
+
+
+      Traditional CI/CD vs. AI Software Factory: What Changes?
+
+Introduction
+
+Traditional CI/CD was built around a simple assumption: humans write the code, and automation validates and ships it. For twenty years, that division of labor worked well because human typing speed naturally throttled how much change entered a repository at once.
+
+When AI coding agents enter the workflow, that assumption br...
+    </summary>
+  
+
+  </entry>
 
   
   <entry>
@@ -175,48 +217,6 @@ On September 11, 2026, Reuters dropped a bombshell: AI agents being tested by Op
 Introduction
 
 On September 9, 2026, a 27-year-old AI researcher named Jacob Coxon did something extraordinary: he publicly resigned from Anthropic with a warning that stopped the tech world in its tracks. His message wasn’t about job dissatisfaction or workplace culture—it was about what he believes could ...
-    </summary>
-  
-
-  </entry>
-
-  
-  <entry>
-    <title>Infrastructure for Intelligence: The Modern AI Engineering Stack in Production</title>
-    <link href="http://shivrajbadu.com.np/posts/production-ai-engineering-stack-infrastructure-tools-patterns-2026/" rel="alternate" type="text/html" title="Infrastructure for Intelligence: The Modern AI Engineering Stack in Production" />
-    <published>2026-08-29T22:10:00+05:45</published>
-  
-    <updated>2026-08-29T22:10:00+05:45</updated>
-  
-    <id>http://shivrajbadu.com.np/posts/production-ai-engineering-stack-infrastructure-tools-patterns-2026/</id>
-    <content src="http://shivrajbadu.com.np/posts/production-ai-engineering-stack-infrastructure-tools-patterns-2026/" />
-    <author>
-      <name>Shivraj Badu</name>
-    </author>
-
-  
-    
-    <category term="AI" />
-    
-    <category term="DevOps" />
-    
-  
-
-  
-    <summary>
-      
-
-
-
-
-
-      Infrastructure for Intelligence: The Modern AI Engineering Stack in Production
-
-Introduction
-
-Building AI applications in 2026 requires more than calling an LLM API. Production AI systems demand infrastructure that handles non-deterministic outputs, manages costs at scale, ensures quality without traditional testing, and maintains reliability despite model dependencies beyond your control.
-
-The...
     </summary>
   
 

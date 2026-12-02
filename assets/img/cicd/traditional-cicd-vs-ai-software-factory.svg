@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="940" viewBox="0 0 1200 940" role="img" aria-labelledby="diagram-title diagram-desc">
+  <title id="diagram-title">Traditional CI/CD vs. AI Software Factory</title>
+  <desc id="diagram-desc">Side-by-side comparison of Traditional CI/CD and an AI Software Factory pipeline separated by a Beyond CI/CD divider and anchored by a Software Factory Platform layer.</desc>
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <linearGradient id="amberCard" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#fff4db"/>
+      <stop offset="100%" stop-color="#fde3b4"/>
+    </linearGradient>
+    <linearGradient id="orangeCard" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#ffbb78"/>
+      <stop offset="100%" stop-color="#fb8c3c"/>
+    </linearGradient>
+    <linearGradient id="greenCard" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#dcfce7"/>
+      <stop offset="100%" stop-color="#bbf7d0"/>
+    </linearGradient>
+    <linearGradient id="brightGreenCard" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#a3e635"/>
+      <stop offset="100%" stop-color="#65a30d"/>
+    </linearGradient>
+    <linearGradient id="goldBar" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#eab308"/>
+    </linearGradient>
+    <linearGradient id="platformBar" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#cffafe"/>
+      <stop offset="100%" stop-color="#bae6fd"/>
+    </linearGradient>
+    <marker id="arrowDark" markerWidth="10" markerHeight="10" refX="7" refY="3.5" orient="auto">
+      <path d="M0,0 L0,7 L8,3.5 z" fill="#334155"/>
+    </marker>
+    <style>
+      .col-title { font: 700 28px Arial, Helvetica, sans-serif; fill: #0f172a; text-anchor: middle; }
+      .pillar-text { font: 700 24px Arial, Helvetica, sans-serif; fill: #422006; text-anchor: middle; }
+      .step-title { font: 700 21px Arial, Helvetica, sans-serif; fill: #0f172a; text-anchor: middle; }
+      .step-sub { font: 400 16px Arial, Helvetica, sans-serif; fill: #334155; text-anchor: middle; }
+      .step-title-dark { font: 700 21px Arial, Helvetica, sans-serif; fill: #0f172a; text-anchor: middle; }
+      .step-sub-dark { font: 500 16px Arial, Helvetica, sans-serif; fill: #1e293b; text-anchor: middle; }
+      .badge-text { font: 700 12px Arial, Helvetica, sans-serif; fill: #1e293b; text-anchor: middle; }
+      .platform-title { font: 700 22px Arial, Helvetica, sans-serif; fill: #0c4a6e; text-anchor: middle; }
+      .platform-sub { font: 500 16px Arial, Helvetica, sans-serif; fill: #1e3a5f; text-anchor: middle; }
+      .card-amber { stroke: #d97706; stroke-width: 2; rx: 14; }
+      .card-orange { stroke: #c2410c; stroke-width: 2; rx: 14; }
+      .card-green { stroke: #16a34a; stroke-width: 2; rx: 14; }
+      .card-bright-green { stroke: #3f6212; stroke-width: 2; rx: 14; }
+      .flow-line { stroke: #334155; stroke-width: 2.5; fill: none; marker-end: url(#arrowDark); }
+      .badge-human { fill: #ffffff; stroke: #64748b; stroke-width: 1.5; rx: 10; }
+      .badge-agent { fill: #ecfccb; stroke: #4d7c0f; stroke-width: 1.5; rx: 10; }
+      .badge-auto { fill: #fef9c3; stroke: #a16207; stroke-width: 1.5; rx: 10; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="940" fill="url(#bgGrad)"/>
+
+  <!-- Column Headers -->
+  <text x="290" y="48" class="col-title">Traditional CI/CD</text>
+  <text x="910" y="48" class="col-title">AI Software Factory</text>
+
+  <!-- Center Divider: Beyond CI/CD -->
+  <rect x="568" y="75" width="64" height="735" rx="18" fill="url(#goldBar)" stroke="#ca8a04" stroke-width="2"/>
+  <text x="600" y="442" class="pillar-text" transform="rotate(-90 600 442)">Beyond CI/CD</text>
+
+  <!-- ==================== LEFT COLUMN: TRADITIONAL CI/CD ==================== -->
+  <!-- 1. Developer -->
+  <rect x="40" y="75" width="500" height="94" class="card-amber" fill="url(#amberCard)"/>
+  <rect x="56" y="106" width="68" height="32" class="badge-human"/>
+  <text x="90" y="126" class="badge-text">HUMAN</text>
+  <text x="315" y="114" class="step-title">Developer</text>
+  <text x="315" y="142" class="step-sub">Writes code</text>
+  <line x1="290" y1="169" x2="290" y2="195" class="flow-line"/>
+
+  <!-- 2. Git Repository -->
+  <rect x="40" y="203" width="500" height="94" class="card-amber" fill="url(#amberCard)"/>
+  <rect x="56" y="234" width="68" height="32" class="badge-human"/>
+  <text x="90" y="254" class="badge-text">HUMAN</text>
+  <text x="315" y="242" class="step-title">Git Repository</text>
+  <text x="315" y="270" class="step-sub">Commit / Pull request</text>
+  <line x1="290" y1="297" x2="290" y2="323" class="flow-line"/>
+
+  <!-- 3. Continuous Integration -->
+  <rect x="40" y="331" width="500" height="94" class="card-amber" fill="url(#amberCard)"/>
+  <rect x="56" y="362" width="68" height="32" class="badge-auto"/>
+  <text x="90" y="382" class="badge-text">AUTO</text>
+  <text x="315" y="370" class="step-title">Continuous Integration</text>
+  <text x="315" y="398" class="step-sub">Build · Test · Scan</text>
+  <line x1="290" y1="425" x2="290" y2="451" class="flow-line"/>
+
+  <!-- 4. Approval Gate -->
+  <rect x="40" y="459" width="500" height="94" class="card-amber" fill="url(#amberCard)"/>
+  <rect x="56" y="490" width="68" height="32" class="badge-human"/>
+  <text x="90" y="510" class="badge-text">HUMAN</text>
+  <text x="315" y="498" class="step-title">Approval Gate</text>
+  <text x="315" y="526" class="step-sub">Review &amp; approve</text>
+  <line x1="290" y1="553" x2="290" y2="579" class="flow-line"/>
+
+  <!-- 5. Continuous Delivery -->
+  <rect x="40" y="587" width="500" height="94" class="card-amber" fill="url(#amberCard)"/>
+  <rect x="56" y="618" width="68" height="32" class="badge-auto"/>
+  <text x="90" y="638" class="badge-text">AUTO</text>
+  <text x="315" y="626" class="step-title">Continuous Delivery</text>
+  <text x="315" y="654" class="step-sub">Release · Deploy</text>
+  <line x1="290" y1="681" x2="290" y2="707" class="flow-line"/>
+
+  <!-- 6. Production -->
+  <rect x="40" y="715" width="500" height="94" class="card-orange" fill="url(#orangeCard)"/>
+  <rect x="56" y="746" width="68" height="32" class="badge-auto"/>
+  <text x="90" y="766" class="badge-text">AUTO</text>
+  <rect x="456" y="746" width="68" height="32" class="badge-human"/>
+  <text x="490" y="766" class="badge-text">HUMAN</text>
+  <text x="290" y="754" class="step-title-dark">Production</text>
+  <text x="290" y="782" class="step-sub-dark">Monitor &amp; observe</text>
+
+  <!-- ==================== RIGHT COLUMN: AI SOFTWARE FACTORY ==================== -->
+  <!-- 1. Developer -->
+  <rect x="660" y="75" width="500" height="82" class="card-green" fill="url(#greenCard)"/>
+  <rect x="676" y="100" width="68" height="32" class="badge-human"/>
+  <text x="710" y="120" class="badge-text">HUMAN</text>
+  <text x="935" y="110" class="step-title">Developer</text>
+  <text x="935" y="136" class="step-sub">Defines intent &amp; requirements</text>
+  <line x1="910" y1="157" x2="910" y2="177" class="flow-line"/>
+
+  <!-- 2. Planning Agent -->
+  <rect x="660" y="184" width="500" height="82" class="card-green" fill="url(#greenCard)"/>
+  <rect x="676" y="209" width="68" height="32" class="badge-agent"/>
+  <text x="710" y="229" class="badge-text">AGENT</text>
+  <text x="935" y="219" class="step-title">Planning Agent</text>
+  <text x="935" y="245" class="step-sub">Context · Specification · Plan</text>
+  <line x1="910" y1="266" x2="910" y2="286" class="flow-line"/>
+
+  <!-- 3. Human Approval -->
+  <rect x="660" y="293" width="500" height="82" class="card-green" fill="url(#greenCard)"/>
+  <rect x="676" y="318" width="68" height="32" class="badge-human"/>
+  <text x="710" y="338" class="badge-text">HUMAN</text>
+  <text x="935" y="328" class="step-title">Human Approval</text>
+  <text x="935" y="354" class="step-sub">Validate the plan</text>
+  <line x1="910" y1="375" x2="910" y2="395" class="flow-line"/>
+
+  <!-- 4. Coding Agent -->
+  <rect x="660" y="402" width="500" height="82" class="card-green" fill="url(#greenCard)"/>
+  <rect x="676" y="427" width="68" height="32" class="badge-agent"/>
+  <text x="710" y="447" class="badge-text">AGENT</text>
+  <text x="935" y="437" class="step-title">Coding Agent</text>
+  <text x="935" y="463" class="step-sub">Implement · Test · Open PR</text>
+  <line x1="910" y1="484" x2="910" y2="504" class="flow-line"/>
+
+  <!-- 5. Review Agent + Human -->
+  <rect x="660" y="511" width="500" height="82" class="card-green" fill="url(#greenCard)"/>
+  <rect x="676" y="536" width="68" height="32" class="badge-agent"/>
+  <text x="710" y="556" class="badge-text">AGENT</text>
+  <rect x="1076" y="536" width="68" height="32" class="badge-human"/>
+  <text x="1110" y="556" class="badge-text">HUMAN</text>
+  <text x="910" y="546" class="step-title">Review Agent + Human</text>
+  <text x="910" y="572" class="step-sub">Validate &amp; approve</text>
+  <line x1="910" y1="593" x2="910" y2="613" class="flow-line"/>
+
+  <!-- 6. CI/CD Pipeline -->
+  <rect x="660" y="620" width="500" height="82" class="card-green" fill="url(#greenCard)"/>
+  <rect x="676" y="645" width="68" height="32" class="badge-agent"/>
+  <text x="710" y="665" class="badge-text">AGENT</text>
+  <rect x="1076" y="645" width="68" height="32" class="badge-auto"/>
+  <text x="1110" y="665" class="badge-text">AUTO</text>
+  <text x="910" y="655" class="step-title">CI/CD Pipeline</text>
+  <text x="910" y="681" class="step-sub">Build · Test · Deploy</text>
+  <line x1="910" y1="702" x2="910" y2="722" class="flow-line"/>
+
+  <!-- 7. Production -->
+  <rect x="660" y="729" width="500" height="82" class="card-bright-green" fill="url(#brightGreenCard)"/>
+  <rect x="676" y="754" width="68" height="32" class="badge-agent"/>
+  <text x="710" y="774" class="badge-text">AGENT</text>
+  <rect x="1076" y="754" width="68" height="32" class="badge-human"/>
+  <text x="1110" y="774" class="badge-text">HUMAN</text>
+  <text x="910" y="764" class="step-title-dark">Production</text>
+  <text x="910" y="790" class="step-sub-dark">Observe · Investigate · Verify</text>
+
+  <!-- ==================== BOTTOM PLATFORM FOUNDATION ==================== -->
+  <rect x="40" y="832" width="1120" height="82" rx="16" fill="url(#platformBar)" stroke="#0284c7" stroke-width="2"/>
+  <text x="600" y="866" class="platform-title">Software Factory Platform</text>
+  <text x="600" y="895" class="platform-sub">Engineering Context · Agents · Tools · Guardrails · Human Oversight</text>
+</svg>
