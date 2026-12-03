@@ -1,0 +1,162 @@
+<svg viewBox="0 0 1200 700" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .stage-box { fill: #f8f9fa; stroke: #333; stroke-width: 2; }
+      .stage-title { font-size: 18px; font-weight: bold; fill: #fff; }
+      .stage-label { font-size: 14px; font-weight: 600; fill: #333; }
+      .stage-desc { font-size: 12px; fill: #555; }
+      .arrow { fill: none; stroke: #666; stroke-width: 3; marker-end: url(#arrowhead); }
+      .complexity { font-size: 11px; fill: #999; font-style: italic; }
+      .header { font-size: 28px; font-weight: bold; fill: #1a1a1a; }
+      .subheader { font-size: 16px; fill: #555; font-weight: 500; }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#666" />
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="600" y="40" text-anchor="middle" class="header">The Five Stages of AI Agent Architecture</text>
+  <text x="600" y="65" text-anchor="middle" class="subheader">From single-shot prompts to production-grade multi-agent systems</text>
+
+  <!-- Stage 1: Prompt -->
+  <rect x="20" y="110" width="180" height="140" rx="8" class="stage-box" style="fill: #e8f4f8;"/>
+  <rect x="20" y="110" width="180" height="35" rx="8" style="fill: #0288d1;"/>
+  <text x="110" y="137" text-anchor="middle" class="stage-title">1. PROMPT</text>
+  <text x="110" y="165" text-anchor="middle" class="stage-label">One Input → One Output</text>
+  <text x="110" y="195" text-anchor="middle" class="stage-desc">Stateless, single-shot</text>
+  <text x="110" y="210" text-anchor="middle" class="stage-desc">transformations</text>
+  <text x="110" y="235" text-anchor="middle" class="complexity">0% autonomy</text>
+
+  <!-- Arrow 1 -->
+  <path class="arrow" d="M 200 180 Q 250 180 280 180" />
+  <text x="240" y="175" text-anchor="middle" class="complexity">+Context</text>
+
+  <!-- Stage 2: Bot -->
+  <rect x="280" y="110" width="180" height="140" rx="8" class="stage-box" style="fill: #f0e8f8;"/>
+  <rect x="280" y="110" width="180" height="35" rx="8" style="fill: #7b1fa2;"/>
+  <text x="370" y="137" text-anchor="middle" class="stage-title">2. BOT</text>
+  <text x="370" y="165" text-anchor="middle" class="stage-label">Rules + Tools + Context</text>
+  <text x="370" y="195" text-anchor="middle" class="stage-desc">Persistent instructions</text>
+  <text x="370" y="210" text-anchor="middle" class="stage-desc">& bounded lookup</text>
+  <text x="370" y="235" text-anchor="middle" class="complexity">5% autonomy</text>
+
+  <!-- Arrow 2 -->
+  <path class="arrow" d="M 460 180 Q 510 180 540 180" />
+  <text x="500" y="175" text-anchor="middle" class="complexity">+Iteration</text>
+
+  <!-- Stage 3: Loop -->
+  <rect x="540" y="110" width="180" height="140" rx="8" class="stage-box" style="fill: #e8f8e8;"/>
+  <rect x="540" y="110" width="180" height="35" rx="8" style="fill: #2e7d32;"/>
+  <text x="630" y="137" text-anchor="middle" class="stage-title">3. LOOP</text>
+  <text x="630" y="165" text-anchor="middle" class="stage-label">Self-Correcting Agent</text>
+  <text x="630" y="195" text-anchor="middle" class="stage-desc">Plan → Execute</text>
+  <text x="630" y="210" text-anchor="middle" class="stage-desc">→ Evaluate → Retry</text>
+  <text x="630" y="235" text-anchor="middle" class="complexity">60% autonomy</text>
+
+  <!-- Arrow 3 -->
+  <path class="arrow" d="M 720 180 Q 770 180 800 180" />
+  <text x="760" y="175" text-anchor="middle" class="complexity">+Specialization</text>
+
+  <!-- Stage 4: Graph -->
+  <rect x="800" y="110" width="180" height="140" rx="8" class="stage-box" style="fill: #f8f4e8;"/>
+  <rect x="800" y="110" width="180" height="35" rx="8" style="fill: #f57f17;"/>
+  <text x="890" y="137" text-anchor="middle" class="stage-title">4. GRAPH</text>
+  <text x="890" y="165" text-anchor="middle" class="stage-label">Multi-Agent Workflows</text>
+  <text x="890" y="195" text-anchor="middle" class="stage-desc">Specialized roles +</text>
+  <text x="890" y="210" text-anchor="middle" class="stage-desc">human checkpoints</text>
+  <text x="890" y="235" text-anchor="middle" class="complexity">75% autonomy</text>
+
+  <!-- Arrow 4 -->
+  <path class="arrow" d="M 980 180 Q 1030 180 1060 180" />
+  <text x="1020" y="175" text-anchor="middle" class="complexity">+Governance</text>
+
+  <!-- Stage 5: Harness -->
+  <rect x="1060" y="110" width="140" height="140" rx="8" class="stage-box" style="fill: #f8e8e8;"/>
+  <rect x="1060" y="110" width="140" height="35" rx="8" style="fill: #c62828;"/>
+  <text x="1130" y="137" text-anchor="middle" class="stage-title">5. HARNESS</text>
+  <text x="1130" y="165" text-anchor="middle" class="stage-label">Production Safety</text>
+  <text x="1130" y="195" text-anchor="middle" class="stage-desc">Monitoring, fallbacks,</text>
+  <text x="1130" y="210" text-anchor="middle" class="stage-desc">budgets & audit</text>
+  <text x="1130" y="235" text-anchor="middle" class="complexity">100% coverage</text>
+
+  <!-- Key Objectives Section -->
+  <line x1="20" y1="290" x2="1180" y2="290" stroke="#ddd" stroke-width="1"/>
+  
+  <text x="600" y="330" text-anchor="middle" class="header" style="font-size: 20px;">The Five Pillars of Each Stage</text>
+
+  <!-- Pillar 1 -->
+  <rect x="30" y="360" width="210" height="300" rx="6" style="fill: #f5f5f5; stroke: #0288d1; stroke-width: 2;"/>
+  <text x="135" y="390" text-anchor="middle" style="font-size: 14px; font-weight: bold; fill: #0288d1;">1. CLARITY</text>
+  <text x="135" y="415" text-anchor="middle" style="font-size: 12px; fill: #333; font-weight: 500;">Single, focused task</text>
+  <text x="45" y="445" style="font-size: 11px; fill: #555;">• One input, one output</text>
+  <text x="45" y="465" style="font-size: 11px; fill: #555;">• No conversation memory</text>
+  <text x="45" y="485" style="font-size: 11px; fill: #555;">• Example-driven prompts</text>
+  <text x="45" y="505" style="font-size: 11px; fill: #555;">• Exact format specs</text>
+  <text x="45" y="535" style="font-size: 10px; fill: #666; font-style: italic;">Signal to upgrade:</text>
+  <text x="45" y="553" style="font-size: 10px; fill: #666;">Rules repeated across</text>
+  <text x="45" y="568" style="font-size: 10px; fill: #666;">many requests</text>
+  <text x="45" y="600" style="font-size: 10px; font-weight: bold; fill: #0288d1;">Cost: Minimal latency</text>
+  <text x="45" y="618" style="font-size: 10px; fill: #666;">Latency + Tokens: Low</text>
+  <text x="45" y="633" style="font-size: 10px; fill: #666;">Failure rate: Low</text>
+
+  <!-- Pillar 2 -->
+  <rect x="260" y="360" width="210" height="300" rx="6" style="fill: #f5f5f5; stroke: #7b1fa2; stroke-width: 2;"/>
+  <text x="365" y="390" text-anchor="middle" style="font-size: 14px; font-weight: bold; fill: #7b1fa2;">2. GROUNDING</text>
+  <text x="365" y="415" text-anchor="middle" style="font-size: 12px; fill: #333; font-weight: 500;">Context + tools</text>
+  <text x="275" y="445" style="font-size: 11px; fill: #555;">• System instructions</text>
+  <text x="275" y="465" style="font-size: 11px; fill: #555;">• Real-time data lookups</text>
+  <text x="275" y="485" style="font-size: 11px; fill: #555;">• Injected context</text>
+  <text x="275" y="505" style="font-size: 11px; fill: #555;">• Human-driven flow</text>
+  <text x="275" y="535" style="font-size: 10px; fill: #666; font-style: italic;">Signal to upgrade:</text>
+  <text x="275" y="553" style="font-size: 10px; fill: #666;">Model guesses facts,</text>
+  <text x="275" y="568" style="font-size: 10px; fill: #666;">needs iteration</text>
+  <text x="275" y="600" style="font-size: 10px; font-weight: bold; fill: #7b1fa2;">Cost: Per-turn tools</text>
+  <text x="275" y="618" style="font-size: 10px; fill: #666;">Latency + Tokens: Moderate</text>
+  <text x="275" y="633" style="font-size: 10px; fill: #666;">Failure rate: Low</text>
+
+  <!-- Pillar 3 -->
+  <rect x="490" y="360" width="210" height="300" rx="6" style="fill: #f5f5f5; stroke: #2e7d32; stroke-width: 2;"/>
+  <text x="595" y="390" text-anchor="middle" style="font-size: 14px; font-weight: bold; fill: #2e7d32;">3. AUTONOMY</text>
+  <text x="595" y="415" text-anchor="middle" style="font-size: 12px; fill: #333; font-weight: 500;">Self-correction loops</text>
+  <text x="505" y="445" style="font-size: 11px; fill: #555;">• Working memory</text>
+  <text x="505" y="465" style="font-size: 11px; fill: #555;">• Evaluation cycles</text>
+  <text x="505" y="485" style="font-size: 11px; fill: #555;">• Max step limits</text>
+  <text x="505" y="505" style="font-size: 11px; fill: #555;">• One coherent goal</text>
+  <text x="505" y="535" style="font-size: 10px; fill: #666; font-style: italic;">Signal to upgrade:</text>
+  <text x="505" y="553" style="font-size: 10px; fill: #666;">One prompt handles too</text>
+  <text x="505" y="568" style="font-size: 10px; fill: #666;">many concerns</text>
+  <text x="505" y="600" style="font-size: 10px; font-weight: bold; fill: #2e7d32;">Cost: Per-loop control</text>
+  <text x="505" y="618" style="font-size: 10px; fill: #666;">Latency + Tokens: High</text>
+  <text x="505" y="633" style="font-size: 10px; fill: #666;">Failure rate: Moderate</text>
+
+  <!-- Pillar 4 -->
+  <rect x="720" y="360" width="210" height="300" rx="6" style="fill: #f5f5f5; stroke: #f57f17; stroke-width: 2;"/>
+  <text x="825" y="390" text-anchor="middle" style="font-size: 14px; font-weight: bold; fill: #f57f17;">4. COORDINATION</text>
+  <text x="825" y="415" text-anchor="middle" style="font-size: 12px; fill: #333; font-weight: 500;">Multi-role workflows</text>
+  <text x="735" y="445" style="font-size: 11px; fill: #555;">• Specialized agents</text>
+  <text x="735" y="465" style="font-size: 11px; fill: #555;">• Branching logic</text>
+  <text x="735" y="485" style="font-size: 11px; fill: #555;">• Human gates</text>
+  <text x="735" y="505" style="font-size: 11px; fill: #555;">• Parallel subtasks</text>
+  <text x="735" y="535" style="font-size: 10px; fill: #666; font-style: italic;">Signal to upgrade:</text>
+  <text x="735" y="553" style="font-size: 10px; fill: #666;">Tasks could run in</text>
+  <text x="735" y="568" style="font-size: 10px; fill: #666;">parallel, different models</text>
+  <text x="735" y="600" style="font-size: 10px; font-weight: bold; fill: #f57f17;">Cost: Per-agent ops</text>
+  <text x="735" y="618" style="font-size: 10px; fill: #666;">Latency + Tokens: Very high</text>
+  <text x="735" y="633" style="font-size: 10px; fill: #666;">Failure rate: Higher</text>
+
+  <!-- Pillar 5 -->
+  <rect x="950" y="360" width="210" height="300" rx="6" style="fill: #f5f5f5; stroke: #c62828; stroke-width: 2;"/>
+  <text x="1055" y="390" text-anchor="middle" style="font-size: 14px; font-weight: bold; fill: #c62828;">5. RELIABILITY</text>
+  <text x="1055" y="415" text-anchor="middle" style="font-size: 12px; fill: #333; font-weight: 500;">Production guardrails</text>
+  <text x="965" y="445" style="font-size: 11px; fill: #555;">• Cost caps & monitoring</text>
+  <text x="965" y="465" style="font-size: 11px; fill: #555;">• Fallback routing</text>
+  <text x="965" y="485" style="font-size: 11px; fill: #555;">• Permission controls</text>
+  <text x="965" y="505" style="font-size: 11px; fill: #555;">• Audit & observability</text>
+  <text x="965" y="535" style="font-size: 10px; fill: #666; font-style: italic;">When needed:</text>
+  <text x="965" y="553" style="font-size: 10px; fill: #666;">Production SLAs, compliance,</text>
+  <text x="965" y="568" style="font-size: 10px; fill: #666;">high-volume traffic</text>
+  <text x="965" y="600" style="font-size: 10px; font-weight: bold; fill: #c62828;">Cost: Infrastructure</text>
+  <text x="965" y="618" style="font-size: 10px; fill: #666;">Latency + Tokens: Buffered</text>
+  <text x="965" y="633" style="font-size: 10px; fill: #666;">Failure rate: Minimal</text>
+</svg>
