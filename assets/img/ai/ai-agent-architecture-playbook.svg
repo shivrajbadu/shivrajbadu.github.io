@@ -23,7 +23,7 @@
   <rect x="20" y="110" width="180" height="140" rx="8" class="stage-box" style="fill: #e8f4f8;"/>
   <rect x="20" y="110" width="180" height="35" rx="8" style="fill: #0288d1;"/>
   <text x="110" y="137" text-anchor="middle" class="stage-title">1. PROMPT</text>
-  <text x="110" y="165" text-anchor="middle" class="stage-label">One Input → One Output</text>
+  <text x="110" y="165" text-anchor="middle" class="stage-label">One Input to One Output</text>
   <text x="110" y="195" text-anchor="middle" class="stage-desc">Stateless, single-shot</text>
   <text x="110" y="210" text-anchor="middle" class="stage-desc">transformations</text>
   <text x="110" y="235" text-anchor="middle" class="complexity">0% autonomy</text>
@@ -38,7 +38,7 @@
   <text x="370" y="137" text-anchor="middle" class="stage-title">2. BOT</text>
   <text x="370" y="165" text-anchor="middle" class="stage-label">Rules + Tools + Context</text>
   <text x="370" y="195" text-anchor="middle" class="stage-desc">Persistent instructions</text>
-  <text x="370" y="210" text-anchor="middle" class="stage-desc">& bounded lookup</text>
+  <text x="370" y="210" text-anchor="middle" class="stage-desc">and bounded lookup</text>
   <text x="370" y="235" text-anchor="middle" class="complexity">5% autonomy</text>
 
   <!-- Arrow 2 -->
@@ -50,8 +50,8 @@
   <rect x="540" y="110" width="180" height="35" rx="8" style="fill: #2e7d32;"/>
   <text x="630" y="137" text-anchor="middle" class="stage-title">3. LOOP</text>
   <text x="630" y="165" text-anchor="middle" class="stage-label">Self-Correcting Agent</text>
-  <text x="630" y="195" text-anchor="middle" class="stage-desc">Plan → Execute</text>
-  <text x="630" y="210" text-anchor="middle" class="stage-desc">→ Evaluate → Retry</text>
+  <text x="630" y="195" text-anchor="middle" class="stage-desc">Plan, Execute</text>
+  <text x="630" y="210" text-anchor="middle" class="stage-desc">Evaluate, Retry</text>
   <text x="630" y="235" text-anchor="middle" class="complexity">60% autonomy</text>
 
   <!-- Arrow 3 -->
@@ -77,7 +77,7 @@
   <text x="1130" y="137" text-anchor="middle" class="stage-title">5. HARNESS</text>
   <text x="1130" y="165" text-anchor="middle" class="stage-label">Production Safety</text>
   <text x="1130" y="195" text-anchor="middle" class="stage-desc">Monitoring, fallbacks,</text>
-  <text x="1130" y="210" text-anchor="middle" class="stage-desc">budgets & audit</text>
+  <text x="1130" y="210" text-anchor="middle" class="stage-desc">budgets and audit</text>
   <text x="1130" y="235" text-anchor="middle" class="complexity">100% coverage</text>
 
   <!-- Key Objectives Section -->
@@ -149,10 +149,10 @@
   <rect x="950" y="360" width="210" height="300" rx="6" style="fill: #f5f5f5; stroke: #c62828; stroke-width: 2;"/>
   <text x="1055" y="390" text-anchor="middle" style="font-size: 14px; font-weight: bold; fill: #c62828;">5. RELIABILITY</text>
   <text x="1055" y="415" text-anchor="middle" style="font-size: 12px; fill: #333; font-weight: 500;">Production guardrails</text>
-  <text x="965" y="445" style="font-size: 11px; fill: #555;">• Cost caps & monitoring</text>
+  <text x="965" y="445" style="font-size: 11px; fill: #555;">• Cost caps and monitoring</text>
   <text x="965" y="465" style="font-size: 11px; fill: #555;">• Fallback routing</text>
   <text x="965" y="485" style="font-size: 11px; fill: #555;">• Permission controls</text>
-  <text x="965" y="505" style="font-size: 11px; fill: #555;">• Audit & observability</text>
+  <text x="965" y="505" style="font-size: 11px; fill: #555;">• Audit and observability</text>
   <text x="965" y="535" style="font-size: 10px; fill: #666; font-style: italic;">When needed:</text>
   <text x="965" y="553" style="font-size: 10px; fill: #666;">Production SLAs, compliance,</text>
   <text x="965" y="568" style="font-size: 10px; fill: #666;">high-volume traffic</text>
