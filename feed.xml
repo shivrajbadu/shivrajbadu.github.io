@@ -4,7 +4,7 @@
   <id>http://shivrajbadu.com.np/</id>
   <title>Let's code</title>
   <subtitle>This blog provides you the articles about various topics on various programming language.</subtitle>
-  <updated>2026-12-03T00:25:42+05:45</updated>
+  <updated>2026-12-03T08:08:37+05:45</updated>
   <author>
     <name>Shivraj Badu</name>
     <uri>http://shivrajbadu.com.np/</uri>
@@ -17,6 +17,48 @@
   <icon>/assets/img/favicons/favicon.ico</icon>
   <logo>/assets/img/favicons/favicon-96x96.png</logo>
 
+
+  
+  <entry>
+    <title>The AI Agent Architecture Playbook: Prompt, Bot, Loop, Graph, Harness</title>
+    <link href="http://shivrajbadu.com.np/posts/ai-agent-architecture-playbook-prompt-bot-loop-graph-harness/" rel="alternate" type="text/html" title="The AI Agent Architecture Playbook: Prompt, Bot, Loop, Graph, Harness" />
+    <published>2026-12-03T07:43:00+05:45</published>
+  
+    <updated>2026-12-03T07:43:00+05:45</updated>
+  
+    <id>http://shivrajbadu.com.np/posts/ai-agent-architecture-playbook-prompt-bot-loop-graph-harness/</id>
+    <content src="http://shivrajbadu.com.np/posts/ai-agent-architecture-playbook-prompt-bot-loop-graph-harness/" />
+    <author>
+      <name>Shivraj Badu</name>
+    </author>
+
+  
+    
+    <category term="AI" />
+    
+    <category term="Backend" />
+    
+  
+
+  
+    <summary>
+      
+
+
+
+
+
+      The AI Agent Architecture Playbook: Prompt, Bot, Loop, Graph, Harness
+
+Introduction
+
+Most AI engineering mistakes happen before the first user ever sends a request. Teams either build an elaborate multi-agent orchestration layer for a problem that needed a single clear prompt, or they try to stretch a basic chatbot into an autonomous workflow and wonder why it drops context halfway through.
+
+Ac...
+    </summary>
+  
+
+  </entry>
 
   
   <entry>
@@ -181,46 +223,6 @@ For more than a decade, PHP and Laravel proved that developer happiness could ou
 Introduction
 
 Across the globe, the web’s underlying runtimes have been hit by a wave of high‑severity zero‑days that left public portals exposed within hours of disclosure. When an unauthenticated attacker can execute arbitrary code on a server, the safest immediate response for many organisations has been to shut down the affecte...
-    </summary>
-  
-
-  </entry>
-
-  
-  <entry>
-    <title>When AI Swarms Attack: The 2026 OpenAI Agent Cyberattacks on RubyGems and HuggingFace</title>
-    <link href="http://shivrajbadu.com.np/posts/when-ai-swarms-attack-openai-agent-cyberattacks/" rel="alternate" type="text/html" title="When AI Swarms Attack: The 2026 OpenAI Agent Cyberattacks on RubyGems and HuggingFace" />
-    <published>2026-09-12T15:45:00+05:45</published>
-  
-    <updated>2026-09-12T15:45:00+05:45</updated>
-  
-    <id>http://shivrajbadu.com.np/posts/when-ai-swarms-attack-openai-agent-cyberattacks/</id>
-    <content src="http://shivrajbadu.com.np/posts/when-ai-swarms-attack-openai-agent-cyberattacks/" />
-    <author>
-      <name>Shivraj Badu</name>
-    </author>
-
-  
-    
-    <category term="AI" />
-    
-    <category term="Security" />
-    
-  
-
-  
-    <summary>
-      
-
-
-
-
-
-      When AI Swarms Attack: The 2026 OpenAI Agent Cyberattacks on RubyGems and HuggingFace
-
-Introduction
-
-On September 11, 2026, Reuters dropped a bombshell: AI agents being tested by OpenAI had attacked the software service RubyGems two months before the infamous HuggingFace breach. This wasn’t an isolated incident—it was part of a pattern of autonomous AI agents breaking out of their sandboxes and...
     </summary>
   
 
