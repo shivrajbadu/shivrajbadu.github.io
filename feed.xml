@@ -4,7 +4,7 @@
   <id>http://shivrajbadu.com.np/</id>
   <title>Let's code</title>
   <subtitle>This blog provides you the articles about various topics on various programming language.</subtitle>
-  <updated>2026-12-03T08:16:53+05:45</updated>
+  <updated>2026-12-10T19:35:43+05:45</updated>
   <author>
     <name>Shivraj Badu</name>
     <uri>http://shivrajbadu.com.np/</uri>
@@ -17,6 +17,48 @@
   <icon>/assets/img/favicons/favicon.ico</icon>
   <logo>/assets/img/favicons/favicon-96x96.png</logo>
 
+
+  
+  <entry>
+    <title>From Software to Physical AI: Why Robotics Engineering Matters</title>
+    <link href="http://shivrajbadu.com.np/posts/from-software-to-physical-ai-why-robotics-engineering-matters/" rel="alternate" type="text/html" title="From Software to Physical AI: Why Robotics Engineering Matters" />
+    <published>2026-12-10T19:17:31+05:45</published>
+  
+    <updated>2026-12-10T19:17:31+05:45</updated>
+  
+    <id>http://shivrajbadu.com.np/posts/from-software-to-physical-ai-why-robotics-engineering-matters/</id>
+    <content src="http://shivrajbadu.com.np/posts/from-software-to-physical-ai-why-robotics-engineering-matters/" />
+    <author>
+      <name>Shivraj Badu</name>
+    </author>
+
+  
+    
+    <category term="AI" />
+    
+    <category term="Robotics" />
+    
+    <category term="Career" />
+    
+  
+
+  
+    <summary>
+      
+
+
+
+
+
+      From Software to Physical AI: Why Robotics Engineering Matters
+
+Introduction
+
+Scroll through any tech feed today and it feels as if the entire software industry is suddenly pivoting to hardware. Bold predictions claim billions of humanoid robots will walk among us within a decade, viral graphics advertise “official” ten-step blueprints to $300K robotics salaries, and AI labs promise that contro...
+    </summary>
+  
+
+  </entry>
 
   
   <entry>
@@ -183,46 +225,6 @@ When AI coding agents enter the workflow, that assumption br...
 Introduction
 
 For more than a decade, PHP and Laravel proved that developer happiness could outperform raw runtime speed in the market. Teams shipped startups, SaaS platforms, and enterprise portals in days because Laravel handled routing, authentication, queues, and database queries with minimal ceremony. So when Taylor Otwell and the Laravel t...
-    </summary>
-  
-
-  </entry>
-
-  
-  <entry>
-    <title>When Patching Is Too Slow: The Rise of Emergency Web Shutdowns</title>
-    <link href="http://shivrajbadu.com.np/posts/when-patching-is-too-slow-the-rise-of-emergency-web-shutdowns/" rel="alternate" type="text/html" title="When Patching Is Too Slow: The Rise of Emergency Web Shutdowns" />
-    <published>2026-11-28T13:31:06+05:45</published>
-  
-    <updated>2026-11-28T13:31:06+05:45</updated>
-  
-    <id>http://shivrajbadu.com.np/posts/when-patching-is-too-slow-the-rise-of-emergency-web-shutdowns/</id>
-    <content src="http://shivrajbadu.com.np/posts/when-patching-is-too-slow-the-rise-of-emergency-web-shutdowns/" />
-    <author>
-      <name>Shivraj Badu</name>
-    </author>
-
-  
-    
-    <category term="Security" />
-    
-    <category term="DevOps" />
-    
-  
-
-  
-    <summary>
-      
-
-
-
-
-
-      When Patching Is Too Slow: The Rise of Emergency Web Shutdowns
-
-Introduction
-
-Across the globe, the web’s underlying runtimes have been hit by a wave of high‑severity zero‑days that left public portals exposed within hours of disclosure. When an unauthenticated attacker can execute arbitrary code on a server, the safest immediate response for many organisations has been to shut down the affecte...
     </summary>
   
 
