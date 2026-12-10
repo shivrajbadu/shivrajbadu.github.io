@@ -4,7 +4,7 @@
   <id>http://shivrajbadu.com.np/</id>
   <title>Let's code</title>
   <subtitle>This blog provides you the articles about various topics on various programming language.</subtitle>
-  <updated>2026-12-10T19:35:43+05:45</updated>
+  <updated>2026-12-10T23:39:25+05:45</updated>
   <author>
     <name>Shivraj Badu</name>
     <uri>http://shivrajbadu.com.np/</uri>
@@ -17,6 +17,48 @@
   <icon>/assets/img/favicons/favicon.ico</icon>
   <logo>/assets/img/favicons/favicon-96x96.png</logo>
 
+
+  
+  <entry>
+    <title>The Backend Engineer's High-Level Guide to Concurrency</title>
+    <link href="http://shivrajbadu.com.np/posts/the-backend-engineers-high-level-guide-to-concurrency/" rel="alternate" type="text/html" title="The Backend Engineer&amp;apos;s High-Level Guide to Concurrency" />
+    <published>2026-12-10T23:25:50+05:45</published>
+  
+    <updated>2026-12-10T23:25:50+05:45</updated>
+  
+    <id>http://shivrajbadu.com.np/posts/the-backend-engineers-high-level-guide-to-concurrency/</id>
+    <content src="http://shivrajbadu.com.np/posts/the-backend-engineers-high-level-guide-to-concurrency/" />
+    <author>
+      <name>Shivraj Badu</name>
+    </author>
+
+  
+    
+    <category term="Backend" />
+    
+    <category term="System-Design" />
+    
+  
+
+  
+    <summary>
+      
+
+
+
+
+
+      The Backend Engineer’s High-Level Guide to Concurrency
+
+Introduction
+
+Imagine two customers clicking Buy Now on the last available pair of headphones at the exact same millisecond. Both requests reach your backend, both read the remaining inventory as 1, both charge a credit card, and both orders succeed—leaving your warehouse one unit short.
+
+Everything worked flawlessly when you tested the en...
+    </summary>
+  
+
+  </entry>
 
   
   <entry>
@@ -183,48 +225,6 @@ Introduction
 Traditional CI/CD was built around a simple assumption: humans write the code, and automation validates and ships it. For twenty years, that division of labor worked well because human typing speed naturally throttled how much change entered a repository at once.
 
 When AI coding agents enter the workflow, that assumption br...
-    </summary>
-  
-
-  </entry>
-
-  
-  <entry>
-    <title>Why Did Laravel Turn to Rust After Years on PHP?</title>
-    <link href="http://shivrajbadu.com.np/posts/why-did-laravel-turn-to-rust-after-years-on-php/" rel="alternate" type="text/html" title="Why Did Laravel Turn to Rust After Years on PHP?" />
-    <published>2026-12-02T23:29:23+05:45</published>
-  
-    <updated>2026-12-02T23:29:23+05:45</updated>
-  
-    <id>http://shivrajbadu.com.np/posts/why-did-laravel-turn-to-rust-after-years-on-php/</id>
-    <content src="http://shivrajbadu.com.np/posts/why-did-laravel-turn-to-rust-after-years-on-php/" />
-    <author>
-      <name>Shivraj Badu</name>
-    </author>
-
-  
-    
-    <category term="Backend" />
-    
-    <category term="Performance" />
-    
-    <category term="AI" />
-    
-  
-
-  
-    <summary>
-      
-
-
-
-
-
-      Why Did Laravel Turn to Rust After Years on PHP?
-
-Introduction
-
-For more than a decade, PHP and Laravel proved that developer happiness could outperform raw runtime speed in the market. Teams shipped startups, SaaS platforms, and enterprise portals in days because Laravel handled routing, authentication, queues, and database queries with minimal ceremony. So when Taylor Otwell and the Laravel t...
     </summary>
   
 
