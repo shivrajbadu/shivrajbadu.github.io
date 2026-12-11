@@ -4,7 +4,7 @@
   <id>http://shivrajbadu.com.np/</id>
   <title>Let's code</title>
   <subtitle>This blog provides you the articles about various topics on various programming language.</subtitle>
-  <updated>2026-12-12T00:27:24+05:45</updated>
+  <updated>2026-12-12T00:43:17+05:45</updated>
   <author>
     <name>Shivraj Badu</name>
     <uri>http://shivrajbadu.com.np/</uri>
@@ -17,6 +17,46 @@
   <icon>/assets/img/favicons/favicon.ico</icon>
   <logo>/assets/img/favicons/favicon-96x96.png</logo>
 
+
+  
+  <entry>
+    <title>Why Amazon Bedrock Gives You Full Control Over Your AI Spend</title>
+    <link href="http://shivrajbadu.com.np/posts/why-amazon-bedrock-full-control-ai-spend/" rel="alternate" type="text/html" title="Why Amazon Bedrock Gives You Full Control Over Your AI Spend" />
+    <published>2026-12-12T00:42:00+05:45</published>
+  
+    <updated>2026-12-12T00:42:00+05:45</updated>
+  
+    <id>http://shivrajbadu.com.np/posts/why-amazon-bedrock-full-control-ai-spend/</id>
+    <content src="http://shivrajbadu.com.np/posts/why-amazon-bedrock-full-control-ai-spend/" />
+    <author>
+      <name>Shivraj Badu</name>
+    </author>
+
+  
+    
+    <category term="AI" />
+    
+    <category term="AWS" />
+    
+  
+
+  
+    <summary>
+      
+
+
+
+
+
+      Why Amazon Bedrock Gives You Full Control Over Your AI Spend
+
+You have a production system. Your team wants to integrate a large language model. The obvious path seems to be signing up directly with Anthropic or OpenAI, grabbing an API key, and shipping. Fast, clean, done.
+
+But if your company already runs on AWS, that path is probably the wrong one—not for technical reasons, but for organizati...
+    </summary>
+  
+
+  </entry>
 
   
   <entry>
@@ -97,46 +137,6 @@ Everything worked flawlessly when you tested the en...
 Introduction
 
 Scroll through any tech feed today and it feels as if the entire software industry is suddenly pivoting to hardware. Bold predictions claim billions of humanoid robots will walk among us within a decade, viral graphics advertise “official” ten-step blueprints to $300K robotics salaries, and AI labs promise that contro...
-    </summary>
-  
-
-  </entry>
-
-  
-  <entry>
-    <title>Why Amazon Bedrock Gives You Full Control Over Your AI Spend</title>
-    <link href="http://shivrajbadu.com.np/posts/why-amazon-bedrock-full-control-ai-spend/" rel="alternate" type="text/html" title="Why Amazon Bedrock Gives You Full Control Over Your AI Spend" />
-    <published>2026-12-10T09:00:00+05:45</published>
-  
-    <updated>2026-12-10T09:00:00+05:45</updated>
-  
-    <id>http://shivrajbadu.com.np/posts/why-amazon-bedrock-full-control-ai-spend/</id>
-    <content src="http://shivrajbadu.com.np/posts/why-amazon-bedrock-full-control-ai-spend/" />
-    <author>
-      <name>Shivraj Badu</name>
-    </author>
-
-  
-    
-    <category term="AI" />
-    
-    <category term="AWS" />
-    
-  
-
-  
-    <summary>
-      
-
-
-
-
-
-      Why Amazon Bedrock Gives You Full Control Over Your AI Spend
-
-You have a production system. Your team wants to integrate a large language model. The obvious path seems to be signing up directly with Anthropic or OpenAI, grabbing an API key, and shipping. Fast, clean, done.
-
-But if your company already runs on AWS, that path is probably the wrong one—not for technical reasons, but for organizati...
     </summary>
   
 
