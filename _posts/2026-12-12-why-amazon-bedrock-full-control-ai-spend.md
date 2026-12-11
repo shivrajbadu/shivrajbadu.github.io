@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Why Amazon Bedrock Gives You Full Control Over Your AI Spend"
-date: 2026-12-10 09:00:00 +0545
+date: 2026-12-12 00:42:00 +0545
 categories: [AI, AWS]
 tags: [aws, amazon-bedrock, llm, ai-agents, cloud, cost-optimization, security, governance]
 ---
