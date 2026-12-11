@@ -4,7 +4,7 @@
   <id>http://shivrajbadu.com.np/</id>
   <title>Let's code</title>
   <subtitle>This blog provides you the articles about various topics on various programming language.</subtitle>
-  <updated>2026-12-10T23:39:25+05:45</updated>
+  <updated>2026-12-12T00:27:24+05:45</updated>
   <author>
     <name>Shivraj Badu</name>
     <uri>http://shivrajbadu.com.np/</uri>
@@ -104,6 +104,46 @@ Scroll through any tech feed today and it feels as if the entire software indust
 
   
   <entry>
+    <title>Why Amazon Bedrock Gives You Full Control Over Your AI Spend</title>
+    <link href="http://shivrajbadu.com.np/posts/why-amazon-bedrock-full-control-ai-spend/" rel="alternate" type="text/html" title="Why Amazon Bedrock Gives You Full Control Over Your AI Spend" />
+    <published>2026-12-10T09:00:00+05:45</published>
+  
+    <updated>2026-12-10T09:00:00+05:45</updated>
+  
+    <id>http://shivrajbadu.com.np/posts/why-amazon-bedrock-full-control-ai-spend/</id>
+    <content src="http://shivrajbadu.com.np/posts/why-amazon-bedrock-full-control-ai-spend/" />
+    <author>
+      <name>Shivraj Badu</name>
+    </author>
+
+  
+    
+    <category term="AI" />
+    
+    <category term="AWS" />
+    
+  
+
+  
+    <summary>
+      
+
+
+
+
+
+      Why Amazon Bedrock Gives You Full Control Over Your AI Spend
+
+You have a production system. Your team wants to integrate a large language model. The obvious path seems to be signing up directly with Anthropic or OpenAI, grabbing an API key, and shipping. Fast, clean, done.
+
+But if your company already runs on AWS, that path is probably the wrong one—not for technical reasons, but for organizati...
+    </summary>
+  
+
+  </entry>
+
+  
+  <entry>
     <title>The AI Agent Architecture Playbook: Prompt, Bot, Loop, Graph, Harness</title>
     <link href="http://shivrajbadu.com.np/posts/ai-agent-architecture-playbook-prompt-bot-loop-graph-harness/" rel="alternate" type="text/html" title="The AI Agent Architecture Playbook: Prompt, Bot, Loop, Graph, Harness" />
     <published>2026-12-03T07:43:00+05:45</published>
@@ -183,48 +223,6 @@ Introduction
 Every great product leaves clues in plain sight. Before writing a single line of code, experienced builders study how existing tools handle data, manage state, load assets, and guide users—not to copy them blindly, but to understand why they work and where they fall short.
 
 Whether you are analyzing a business model, mobil...
-    </summary>
-  
-
-  </entry>
-
-  
-  <entry>
-    <title>Traditional CI/CD vs. AI Software Factory: What Changes?</title>
-    <link href="http://shivrajbadu.com.np/posts/traditional-cicd-vs-ai-software-factory-what-changes/" rel="alternate" type="text/html" title="Traditional CI/CD vs. AI Software Factory: What Changes?" />
-    <published>2026-12-03T00:00:35+05:45</published>
-  
-    <updated>2026-12-03T00:00:35+05:45</updated>
-  
-    <id>http://shivrajbadu.com.np/posts/traditional-cicd-vs-ai-software-factory-what-changes/</id>
-    <content src="http://shivrajbadu.com.np/posts/traditional-cicd-vs-ai-software-factory-what-changes/" />
-    <author>
-      <name>Shivraj Badu</name>
-    </author>
-
-  
-    
-    <category term="DevOps" />
-    
-    <category term="AI" />
-    
-  
-
-  
-    <summary>
-      
-
-
-
-
-
-      Traditional CI/CD vs. AI Software Factory: What Changes?
-
-Introduction
-
-Traditional CI/CD was built around a simple assumption: humans write the code, and automation validates and ships it. For twenty years, that division of labor worked well because human typing speed naturally throttled how much change entered a repository at once.
-
-When AI coding agents enter the workflow, that assumption br...
     </summary>
   
 
