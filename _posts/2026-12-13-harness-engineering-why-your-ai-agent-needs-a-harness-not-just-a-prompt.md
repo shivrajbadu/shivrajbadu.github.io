@@ -26,21 +26,7 @@ Most teams only think about the inner layer. The outer layer is where your lever
 
 ## The Structural View
 
-```mermaid
-graph TD
-    A[👤 Human Intent] --> B[Outer Harness]
-    B --> |AGENTS.md · Skills · MCP| C{AI Coding Agent}
-    C --> |Actions| D[Codebase]
-    D --> |Linters · Tests · Type Checks| E[Sensors]
-    E --> |Feedback Loop| C
-    C --> |Output| F[Review Step]
-    F --> |Approve / Reject| A
-
-    style C fill:#4f46e5,color:#fff,stroke:#3730a3
-    style B fill:#0ea5e9,color:#fff,stroke:#0284c7
-    style E fill:#10b981,color:#fff,stroke:#059669
-    style F fill:#f59e0b,color:#fff,stroke:#d97706
-```
+![AI Agent Harness structural view — human intent flows into guides, guides instruct the agent, the agent acts on the codebase, sensors check output and feed back to the agent, a review gate approves before returning to the human](/assets/img/ai/harness-engineering-structural-view.svg)
 
 *The agent sits at the center. The harness wraps it on all sides: guides feed context in before it acts, sensors push feedback back after it acts, and a review step gates what reaches production.*
 
